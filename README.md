@@ -16,6 +16,7 @@ You can support the development of VisionCamera by [sponsoring **@mrousavy** on 
 
 > See [this issue](https://github.com/react-native-community/react-native-camera/issues/3000) for more details.
 
+
 Первое изменение первый коммит второй ветки
-Второе изменение второй коммити второй ветки
 Третье изменение третий коммит второй ветки
+первое изменение первого коммита 
